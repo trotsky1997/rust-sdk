@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.12.2](https://github.com/agentclientprotocol/rust-sdk/compare/v0.12.1...v0.12.2) - 2026-05-25
+
+### Added
+
+- *(acp)* Add unstable (very experimental!) protocol v2 support ([#170](https://github.com/agentclientprotocol/rust-sdk/pull/170))
+
 ## [0.12.1](https://github.com/agentclientprotocol/rust-sdk/compare/v0.12.0...v0.12.1) - 2026-05-17
 
 ### Other
