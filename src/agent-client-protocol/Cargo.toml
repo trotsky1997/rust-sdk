@@ -18,9 +18,13 @@ default = []
 unstable = [
     "unstable_auth_methods",
     "unstable_boolean_config",
+    "unstable_cancel_request",
+    "unstable_elicitation",
+    "unstable_llm_providers",
     "unstable_logout",
     "unstable_mcp_over_acp",
     "unstable_message_id",
+    "unstable_nes",
     "unstable_session_additional_directories",
     "unstable_session_delete",
     "unstable_session_fork",
@@ -29,14 +33,20 @@ unstable = [
 ]
 unstable_auth_methods = ["agent-client-protocol-schema/unstable_auth_methods"]
 unstable_boolean_config = ["agent-client-protocol-schema/unstable_boolean_config"]
+unstable_cancel_request = ["agent-client-protocol-schema/unstable_cancel_request"]
+unstable_elicitation = ["agent-client-protocol-schema/unstable_elicitation"]
+unstable_llm_providers = ["agent-client-protocol-schema/unstable_llm_providers"]
 unstable_logout = ["agent-client-protocol-schema/unstable_logout"]
 unstable_mcp_over_acp = ["agent-client-protocol-schema/unstable_mcp_over_acp"]
 unstable_message_id = ["agent-client-protocol-schema/unstable_message_id"]
+unstable_nes = ["agent-client-protocol-schema/unstable_nes"]
 unstable_session_additional_directories = ["agent-client-protocol-schema/unstable_session_additional_directories"]
 unstable_session_delete = ["agent-client-protocol-schema/unstable_session_delete"]
 unstable_session_fork = ["agent-client-protocol-schema/unstable_session_fork"]
 unstable_session_model = ["agent-client-protocol-schema/unstable_session_model"]
 unstable_session_usage = ["agent-client-protocol-schema/unstable_session_usage"]
+# Protocol-v2 is intentionally NOT included in the `unstable` umbrella:
+# it switches the wire schema, so consumers should opt in deliberately.
 unstable_protocol_v2 = ["agent-client-protocol-schema/unstable_protocol_v2"]
 
 [dependencies]
